@@ -1,8 +1,8 @@
-user = {
-  "age": 1, "name": "Yasir", "date": 23122003
-  }
-
-user["age"] = 18
-
-for k, v in user.items():
-  print("Key: ", k, "Value: ", v)
+try:
+    result = e
+except ZeroDivisionError:
+    # Catches ONLY division by zero
+    print("You cannot divide by zero.")
+except Exception as e:
+    # Catches ALL other errors (like 'catch (e)')
+    print(f"Unknowns error: {e}")
